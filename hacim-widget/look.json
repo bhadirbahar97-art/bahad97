@@ -1,0 +1,7 @@
+{"level": 2, "use": "personal", "core": "a chart of trading volume of BTC and ETH, hour by hour for the last 24 hours, with each 24 hour total and its change against the 24 hours before", "asked": "none", "theme": null, "manner": null, "play": false, "build": "coins",
+"ideas": [
+{"name": "Hourly volume bars", "body": "count, the 24 hour total over 24 hourly bars per coin", "move": "bars", "holds": "bar height shows USD traded each hour, the busiest hour is lit", "own": false, "ground": ["#1E3A6E", "#12233F", "#FFC65C", "#8FB4F0"], "rows": "coin name and total over its bars", "fit": 5, "calm": false},
+{"name": "Volume wave", "body": "count, the total over one filled curve per coin", "move": "curve", "holds": "curve height shows USD traded each hour", "own": false, "ground": ["#3A2A66", "#221840", "#FFC65C", "#C3B0FF"], "rows": "coin name and total over its curve", "fit": 3, "calm": false},
+{"name": "Hour dots", "body": "count, 24 dots per coin, stronger when busier", "move": "dots", "holds": "dot strength shows USD traded each hour", "own": false, "ground": ["#234043", "#14282A", "#FFC65C", "#9AD8DC"], "rows": "coin name, total, a strip of dots", "fit": 2, "calm": false},
+{"name": "Plain totals", "body": "split, type and one box per coin", "move": "plate", "holds": "number shows the total, line below the change", "own": false, "ground": ["#2A2F3A", "#1C2029", "#FFC65C", "#C9D2E0"], "rows": "coin name left, total right, one soft line", "fit": 2, "calm": true}
+]}
